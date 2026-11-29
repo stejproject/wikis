@@ -23,3 +23,4 @@ Sesuai dengan lisensi STEJ tentunya.
 6. https://stejproject.github.io/Blantik-Gancar/store-toko.html?merchant=lCWUeA1ehMfFb95XG2bp6OsW0Uf1 Toko Kopi Blantik Samples
 7. https://stejproject.github.io/budget-line/ budget mainline
 8. https://stejproject.github.io/openproject/chemist-sim.html chemist similator and bep
+9. https://stejproject.github.io/openproject/detectcctv.html Deteksi cctv sekitar
