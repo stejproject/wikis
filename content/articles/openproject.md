@@ -24,3 +24,4 @@ Sesuai dengan lisensi STEJ tentunya.
 7. https://stejproject.github.io/budget-line/ budget mainline
 8. https://stejproject.github.io/openproject/chemist-sim.html chemist similator and bep
 9. https://stejproject.github.io/openproject/detectcctv.html Deteksi cctv sekitar
+10. https://stejproject.github.io/posts/youtube/youtube-post.html Youtube posts
