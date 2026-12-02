@@ -25,3 +25,5 @@ Sesuai dengan lisensi STEJ tentunya.
 8. https://stejproject.github.io/openproject/chemist-sim.html chemist similator and bep
 9. https://stejproject.github.io/openproject/detectcctv.html Deteksi cctv sekitar
 10. https://stejproject.github.io/posts/youtube/youtube-post.html Youtube posts
+11. https://stejproject.github.io/posts/contact/console.html Teks console
+12. view-source:https://stejproject.github.io/textedit/
