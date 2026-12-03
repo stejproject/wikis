@@ -48,12 +48,12 @@ Jika seseorang telah melakukan pelanggaran hukum tersebut, langkah yang tepat ad
 
 Berikut adalah tahapan proses hukum dan konsekuensi yang akan dihadapi jika perbuatan tersebut terbukti secara hukum:
 
-1. Tahapan Proses Peradilan Pidana
+### Tahapan Proses Peradilan Pidana
 
 - **Penetapan Tersangka hingga Persidangan:** Setelah penyidik menemukan minimal dua alat bukti yang sah (seperti keterangan korban/saksi, surat keterangan psikolog/psikiater, visum, atau rekaman elektronik sesuai Pasal 24–25 UU TPKS), perkara akan dilimpahkan ke kejaksaan untuk disidangkan di pengadilan negeri dalam sidang tertutup (Pasal 58 UU TPKS).
 - **Tidak Dapat Diselesaikan di Luar Pengadilan:** Berdasarkan **Pasal 23 UU TPKS**, perkara kekerasan seksual yang sudah berjalan tidak dapat dihentikan melalui perdamaian atau mediasi di luar proses peradilan (kecuali jika pelakunya masih kategori Anak).
 
-2. Sanksi Utama dan Tambahan (Vonis Hakim)
+### Sanksi Utama dan Tambahan (Vonis Hakim)
 
 Jika majelis hakim menyatakan terdakwa terbukti bersalah secara sah dan meyakinkan, sanksi yang dapat dijatuhkan meliputi:
 
@@ -76,3 +76,17 @@ Meskipun perbuatan terbukti benar, terlapor tetap memiliki hak hukum untuk didam
 - https://www.alodokter.com/komunitas/topic/emosi-meledak-ledak-tanpa-sebab--kenapa-
 
 ### Pelengkap
+
+---
+
+### Daftar Kontak Layanan Bantuan Nasional (Indonesia)
+
+Bagi pembaca yang membutuhkan dukungan psikologis awal, pelaporan kasus kekerasan seksual, maupun pendampingan hukum, layanan resmi berikut dapat diakses di seluruh Indonesia:
+
+| Jenis Layanan | Nama Lembaga / Program | Kontak & Akses Resmi | Keterangan |
+| --- | --- | --- | --- |
+| **Konseling Kesehatan Jiwa** | **Healing119.id** (Kementerian Kesehatan RI) | • **Telepon:** `119` (ekstensi `8`)<br>• **Situs:** [healing119.id](https://healing119.id) | Layanan pertolongan pertama psikologis & dukungan emosional daring gratis (24 jam, rahasia). |
+| **Pengaduan & Pendampingan Kekerasan** | **SAPA 129** (Kementerian PPPA) | • **Hotline:** `129`<br>• **WhatsApp:** `08111-129-129`<br>• **Situs:** [laporsapa129.kemenpppa.go.id](https://laporsapa129.kemenpppa.go.id/) | Layanan pengaduan, penjangkauan, rujukan psikologis, dan pendampingan hukum kasus kekerasan terhadap perempuan dan anak (24 jam). |
+| **Darurat Kepolisian** | **Call Center Polri** | • **Telepon:** `110` | Layanan darurat kepolisian nasional bebas pulsa (24 jam). |
+| **Bantuan Hukum Gratis** | **YLBHI / LBH** (Yayasan Lembaga Bantuan Hukum Indonesia) | • **Telepon (Kantor Pusat):** `(021) 3929840`<br>• **Situs & Direktori Cabang:** [ylbhi.or.id](https://ylbhi.or.id/) | Bantuan dan konsultasi hukum bagi masyarakat kurang mampu dan pencari keadilan di berbagai kota di Indonesia. |
+| **Direktori Layanan Terpadu** | **Cari Layanan** | • **Situs:** [carilayanan.com](https://carilayanan.com/) | Direktori lembaga penyedia layanan konseling, bantuan hukum, medis, dan rumah aman di berbagai daerah di Indonesia. |
