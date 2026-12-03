@@ -4,6 +4,10 @@ categories:
   - Wiki
   - Artikel
   - Rule
+  - Aturan
+  - Banding
+  - Stranduum
+  - Indonesia
 ---
 **Kekerasan seksual di ruang publik** mencakup berbagai tindakan bernuansa seksual—baik verbal, non-verbal, maupun fisik—yang dilakukan tanpa persetujuan korban. Memahami pola perilaku, langkah pencegahan bagi individu yang memiliki dorongan berisiko, serta konsekuensi hukumnya berdasarkan hukum di Indonesia sangat penting untuk menciptakan ruang publik yang aman.
 
@@ -42,7 +46,11 @@ Jika seseorang telah melakukan pelanggaran hukum tersebut, langkah yang tepat ad
 
 ## Pranala
 
+### Utama
+
 - [Undang-Undang Republik Indonesia Nomor 12 Tahun 2022 tentang Tindak Pidana Kekerasan Seksual (UU TPKS). JDIH Kemnaker](https://jdih.kemnaker.go.id/asset/data_puu/2022UU012.pdf)
 - Kementerian Kesehatan Republik Indonesia – Layanan Kesehatan Jiwa dan Konseling Psikologis.
 - https://www.alodokter.com/ayo-antisipasi-watak-pelaku-kekerasan-seksual-dari-sekarang
 - https://www.alodokter.com/komunitas/topic/emosi-meledak-ledak-tanpa-sebab--kenapa-
+
+### Pelengkap
