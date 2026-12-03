@@ -44,6 +44,28 @@ Ketentuan Pokok dalam UU TPKS
 
 Jika seseorang telah melakukan pelanggaran hukum tersebut, langkah yang tepat adalah menghentikan seluruh kontak dengan korban (untuk menghindari intimidasi), berkonsultasi dengan advokat atau Lembaga Bantuan Hukum (LBH) untuk pendampingan prosedur hukum, serta menjalani evaluasi psikiatri secara kooperatif.
 
+## Apabila laporan tersebut terbukti benar berdasarkan alat bukti yang sah dan keyakinan hakim di persidangan, terlapor akan ditetapkan sebagai tersangka, terdakwa, hingga dijatuhi putusan pidana sesuai ketentuan UU Nomor 12 Tahun 2022 tentang Tindak Pidana Kekerasan Seksual (UU TPKS).
+
+Berikut adalah tahapan proses hukum dan konsekuensi yang akan dihadapi jika perbuatan tersebut terbukti secara hukum:
+
+1. Tahapan Proses Peradilan Pidana
+
+- **Penetapan Tersangka hingga Persidangan:** Setelah penyidik menemukan minimal dua alat bukti yang sah (seperti keterangan korban/saksi, surat keterangan psikolog/psikiater, visum, atau rekaman elektronik sesuai Pasal 24–25 UU TPKS), perkara akan dilimpahkan ke kejaksaan untuk disidangkan di pengadilan negeri dalam sidang tertutup (Pasal 58 UU TPKS).
+- **Tidak Dapat Diselesaikan di Luar Pengadilan:** Berdasarkan **Pasal 23 UU TPKS**, perkara kekerasan seksual yang sudah berjalan tidak dapat dihentikan melalui perdamaian atau mediasi di luar proses peradilan (kecuali jika pelakunya masih kategori Anak).
+
+2. Sanksi Utama dan Tambahan (Vonis Hakim)
+
+Jika majelis hakim menyatakan terdakwa terbukti bersalah secara sah dan meyakinkan, sanksi yang dapat dijatuhkan meliputi:
+
+- **Pidana Pokok (Penjara dan/atau Denda):** Besaran hukuman disesuaikan dengan jenis pasalnya—misalnya maksimal 9 bulan penjara dan/atau denda maksimal Rp10 juta untuk pelecehan nonfisik (Pasal 5), hingga maksimal 4–12 tahun penjara dan/atau denda untuk pelecehan fisik (Pasal 6).
+- **Kewajiban Membayar Restitusi (Ganti Rugi):** Berdasarkan **Pasal 16 dan Pasal 30 UU TPKS**, hakim mewajibkan pelaku membayar ganti rugi materiil maupun imateriil kepada korban (untuk perbuatan dengan ancaman penjara 4 tahun atau lebih). Jika tidak dibayar, harta kekayaan pelaku dapat disita dan dilelang oleh jaksa, atau diganti dengan pidana penjara pengganti (Pasal 33 UU TPKS).
+- **Pidana Tambahan:** Untuk tindak pidana tertentu (ancaman 4 tahun ke atas), hakim dapat menjatuhkan pidana tambahan berupa pengumuman identitas pelaku, pencabutan hak asuh, atau perampasan harta hasil kejahatan (Pasal 16 ayat 2 UU TPKS).
+- **Tindakan Rehabilitasi:** Berdasarkan **Pasal 17 UU TPKS**, selain hukuman pidana, pelaku dapat dikenakan tindakan wajib menjalani **rehabilitasi medis dan rehabilitasi sosial** di bawah koordinasi jaksa serta pengawasan Kementerian Kesehatan dan Kementerian Sosial.
+
+3. Hal yang Tetap Perlu Dilakukan Terlapor/Terdakwa
+
+Meskipun perbuatan terbukti benar, terlapor tetap memiliki hak hukum untuk didampingi oleh penasihat hukum (advokat/LBH) guna memastikan hukuman yang dijatuhkan proporsional, bersikap kooperatif selama pemeriksaan, serta mulai menjalani evaluasi atau terapi psikologis/psikiatri secara mandiri sebagai bentuk itikad baik di hadapan pengadilan.
+
 ## Pranala
 
 ### Utama
