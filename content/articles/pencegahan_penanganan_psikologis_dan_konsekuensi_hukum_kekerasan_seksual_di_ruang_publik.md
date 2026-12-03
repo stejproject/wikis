@@ -19,6 +19,45 @@ Pelaku kekerasan seksual di tempat umum umumnya tidak dapat dikenali dari penamp
 - **Intimidasi non-verbal:** Melakukan tatapan mengintimidasi, menguntit (_stalking_), memberikan gestur tidak pantas, atau mendekati korban secara tidak wajar.
 - **Memanfaatkan situasi:** Memanfaatkan kondisi tempat umum yang berdesakan maupun sepi, serta menggunakan bujukan atau paksaan untuk melakukan kontak fisik tanpa izin.
 
+## **Perbedaan respons sosial maupun hukum tersebut bukan ditentukan oleh jenis kelamin pelakunya, melainkan oleh ada tidaknya persetujuan (_consent_), konteks hubungan, relasi kuasa, dan tujuan merendahkan martabat.** 
+
+Baik laki-laki maupun perempuan secara hukum memiliki kedudukan yang sama di hadapan UU TPKS apabila melakukan tindakan seksual tanpa persetujuan.
+
+Penjelasan mengapa batas antara _flirting_ (rayuan/kode) dan pelecehan sering terlihat berbeda dalam praktik sehari-hari:
+
+### 1. _Flirting_ vs Pelecehan: Kuncinya Ada pada Persetujuan dan Timbal Balik
+
+- **_Flirting_&#32;bersifat dua arah dan setara:** Kode atau rayuan terjadi dalam situasi yang nyaman, kedua pihak memiliki ketertarikan atau ruang untuk menolak tanpa rasa takut, serta berhenti segera ketika pihak lain menunjukkan ketidaknyamanan.
+- **Pelecehan bersifat sepihak dan memaksa:** Tindakan berubah menjadi pelecehan ketika dilakukan secara sepihak kepada orang asing atau orang yang jelas tidak menginginkannya—misalnya siulan di jalan (_catcalling_), komentar fisik vulgar, tatapan mengintimidasi, atau terus mengejar meski sudah diabaikan.
+
+### 2. Mengapa Laki-Laki Lebih Sering Dianggap Mengancam Saat Melakukan "Kode"?
+
+- **Faktor kerentanan fisik dan pengalaman di ruang publik:** Secara statistik dan realitas sosial, perempuan jauh lebih sering mengalami kekerasan fisik maupun verbal di tempat umum. Akibatnya, ketika orang asing (terutama laki-laki) melempar "kode" di ruang publik, respons alami banyak perempuan adalah waspada demi keselamatan diri, bukan menganggapnya sebagai candaan romantis.
+- **Perbedaan cara menyampaikan "kode":** Kode ketertarikan yang sehat biasanya halus, sopan, dan menghargai batasan personal (misalnya mengajak mengobrol wajar atau memberi senyum sopan). Sebaliknya, tindakan yang kerap disebut "kode" di jalanan sering kali berupa komentar terhadap bentuk tubuh atau siulan yang memang bertujuan objekifikasi.
+
+### 3. Posisi Hukum Berlaku Sama bagi Siapa Saja (Penting Dibaca)
+
+- **Netral gender dalam UU TPKS:** Pasal 5 dan Pasal 6 UU TPKS menggunakan frasa **"Setiap Orang"**, yang artinya perempuan pun dapat dipidana jika melakukan pelecehan seksual fisik maupun nonfisik terhadap laki-laki tanpa persetujuan dan dengan maksud merendahkan martabatnya.
+- **Laki-laki juga bisa menjadi korban:** Perbedaan yang sering terjadi di masyarakat adalah laki-laki yang mengalami pelecehan dari perempuan cenderung jarang melapor atau menganggapnya hal sepele karena stigma sosial, bukan karena hukumnya membolehkan perempuan melecehkan.
+
+### Perbedaan utama antara ketertarikan (_flirting_) yang sehat dan pelecehan seksual terletak pada konteks hubungan, cara penyampaian, persetujuan (_consent_), serta respons terhadap penolakan.
+
+Berikut adalah perbandingan konkret dalam situasi sehari-hari agar batasannya mudah dipahami secara objektif:
+
+| **Situasi / Konteks** | \*Flirting**\* / Ketertarikan yang Sehat** | **Pelecehan Seksual (Nonfisik / Fisik)** |
+| --- | --- | --- |
+| **1. Memberi Pujian** | Memuji hal yang netral dan sopan dalam konteks obrolan wajar, misalnya: *"Gaya berpakaianmu hari ini rapi banget"* atau *"Senyummu ramah sekali."* | Mengomentari bagian tubuh atau bernuansa seksual secara sepihak, misalnya: *"Bodi kamu seksi banget"* atau bersiul (*catcalling*) saat orang asing melintas. |
+| **2. Mengajak Berkenalan di Tempat Umum** | Menyapa dengan sopan di situasi yang kondusif, menjaga jarak fisik yang aman, lalu mundur dengan santun jika lawan bicara terlihat sibuk atau menolak. | Mengikuti (*stalking*), mencegat jalan, menatap bagian tubuh secara intens, atau terus memaksa meminta nomor kontak meski sudah ditolak. |
+| **3. Kontak Fisik Ringan** | Menyentuh lengan atau bahu secara singkat hanya setelah ada kedekatan emosional dan sinyal kenyamanan yang jelas dari kedua belah pihak. | Sengaja menyenggol bagian tubuh sensitif di transportasi umum yang padat, merangkul tiba-tiba, atau menahan tangan orang lain tanpa izin. |
+| **4. Komunikasi Melalui Pesan / Media Sosial** | Mengirim pesan sapaan yang wajar, membalas cerita (*story*) dengan topik umum, dan menghormati jika pesan hanya dibaca atau dibalas singkat. | Mengirim pesan bernuansa seksual vulgar, meminta foto pribadi tidak senonoh, atau mengirim gambar/video bermuatan seksual tanpa diminta (*cyber flashing*). |
+| **5. Respons Saat Ditolak atau Diabaikan** | Menerima penolakan dengan dewasa, meminta maaf jika membuat tidak nyaman, dan menghentikan pendekatan. | Marah, menghina fisik korban karena ditolak, menyebarkan rumor, atau mengancam akan menyebarkan data/foto pribadi. |
+
+### Tiga Tolok Ukur Sederhana untuk Mengecek Batasan
+
+1. **Uji Timbal Balik (_Reciprocity_):** Apakah lawan bicara membalas dengan antusias dan nyaman, atau justru menghindar, diam kaku, dan menutup diri?
+2. **Uji Ruang Aman (_Exit Option_):** Apakah lawan bicara berada dalam posisi bebas untuk pergi atau menolak tanpa merasa terancam secara fisik, sosial, maupun pekerjaan?
+3. **Uji Martabat:** Apakah ucapan atau tindakan tersebut memperlakukan lawan bicara sebagai manusia yang dihormati, atau sekadar objek seksual?
+
 ## Langkah Pencegahan Bagi Individu yang Memiliki Dorongan Berisiko
 
 Individu yang menyadari adanya dorongan seksual agresif atau sulit dikendalikan—namun **belum melakukan tindakan** terhadap orang lain—dapat mencegah terjadinya tindak pidana melalui intervensi dini:
