@@ -26,4 +26,5 @@ Sesuai dengan lisensi STEJ tentunya.
 9. https://stejproject.github.io/openproject/detectcctv.html Deteksi cctv sekitar
 10. https://stejproject.github.io/posts/youtube/youtube-post.html Youtube posts
 11. https://stejproject.github.io/posts/contact/console.html Teks console
-12. view-source:https://stejproject.github.io/textedit/
+12. view-source:https://stejproject.github.io/textedit/ Teks Editor
+13. https://stejproject.github.io/taskbar/solitaire/src/ Solitaire
