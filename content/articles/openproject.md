@@ -28,3 +28,4 @@ Sesuai dengan lisensi STEJ tentunya.
 11. https://stejproject.github.io/posts/contact/console.html Teks console
 12. view-source:https://stejproject.github.io/textedit/ Teks Editor
 13. https://stejproject.github.io/taskbar/solitaire/src/ Solitaire
+14. https://stejproject.github.io/taskbar/STEJSCAN.html STEJSCAN by STEJ Project
