@@ -42,7 +42,21 @@ Sumbernya ketemu untuk tiap tantangan. Ada satu hal yang perlu diketahui dulu: t
 
 ## Yang Kita lakukan
 
-Point 1 mewajibkan agar segera mengadaptasi penuh enkripsi post quantuum dan keamanan kercedasan forecasting buatan. Kalau dari sisi pengguna akhir, wajib memeriksa apakah peranti keamanannya sudah ada fitur wajib post quantuum dan keamanan kecerdasan forecasting buatan.
+_Point 1 Untuk pengguna akhir:_ perbarui sistem dan aplikasi secara rutin, pilih layanan yang mengumumkan dukungan kriptografi pasca-kuantum, dan konfirmasi permintaan uang atau data lewat jalur kedua, meskipun suara atau videonya terdengar meyakinkan._&#32;Untuk organisasi:_ data inventaris sistem yang memakai enkripsi RSA atau ECC, terutama untuk data yang harus tetap rahasia bertahun-tahun. Susun rencana migrasi ke standar pasca-kuantum NIST (ML-KEM, ML-DSA, SLH-DSA) dengan tenggat 2035 sebagai acuan. Tinjau keamanan alat AI yang dipakai, dan latih staf mengenali penipuan berbasis AI.
+
+## Kaitan dengan STEJSCAN
+
+STEJSCAN adalah pemindai berbasis web yang berjalan di browser pengguna. Isi file tidak diunggah ke server. Alat ini memeriksa file, URL, hash, dan skrip, lalu memberi penilaian: tidak ada indikasi, mencurigakan, atau berbahaya.
+
+Sebagian tantangan di halaman ini bisa dibantu STEJSCAN pada tingkat dasar:
+
+- **Penipuan dan identitas palsu.** STEJSCAN menganalisis pola phishing pada URL, seperti domain yang meniru merek, alamat IP, dan tautan pendek. Alat ini juga mendeteksi ekstensi ganda seperti `faktur.pdf.exe`.
+- **Rantai pasok.** STEJSCAN membaca isi arsip ZIP, APK, dan DOCX untuk mencari file program atau makro tersembunyi tanpa mengekstraknya.
+- **Serangan berbantuan AI.** Pola skrip berbahaya, seperti PowerShell terenkripsi dan JavaScript yang diobfuscasi, bisa ditandai. Namun phishing buatan AI yang rapi belum tentu terdeteksi.
+
+Beberapa tantangan di halaman ini tidak ditangani STEJSCAN, yaitu migrasi enkripsi pasca-kuantum, keamanan infrastruktur kritis dan perangkat IoT, kekurangan tenaga ahli, dan kepatuhan UU PDP. Keempatnya menuntut kebijakan, rencana organisasi, dan alat yang berbeda.
+
+STEJSCAN adalah pemindai heuristik. Alat ini tidak punya database signature, tidak memberi perlindungan real-time, dan tidak bisa membuka arsip berpassword. Hasil "tidak ada indikasi" bukan jaminan aman. Untuk file penting, pengguna dianjurkan membuka laporan VirusTotal dari tombol yang tersedia di tiap hasil dan memakai pemindai endpoint atau EDR pada perangkat.
 
 ## Pranala
 
