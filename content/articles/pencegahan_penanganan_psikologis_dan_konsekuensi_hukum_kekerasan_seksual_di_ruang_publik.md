@@ -105,9 +105,9 @@ Jika majelis hakim menyatakan terdakwa terbukti bersalah secara sah dan meyakink
 
 Meskipun perbuatan terbukti benar, terlapor tetap memiliki hak hukum untuk didampingi oleh penasihat hukum (advokat/LBH) guna memastikan hukuman yang dijatuhkan proporsional, bersikap kooperatif selama pemeriksaan, serta mulai menjalani evaluasi atau terapi psikologis/psikiatri secara mandiri sebagai bentuk itikad baik di hadapan pengadilan.
 
-> "Etsi tibi iam ignovit teque admonuit, nomen tuum numquam in mundo, in caelo, neque in inferno cognoscetur aut memorabitur."
+> ⚜️ "Etsi tibi iam ignovit teque admonuit, nomen tuum numquam in mundo neque in aeternitate cognoscetur aut memorabitur."
 
-Meski ia sudah memaafkan dan menasihati mu, namamu tak akan pernah dikenal dan dikenang di dunia, surga, dan neraka.
+Meski ia sudah memaafkan dan menasihati mu, namamu tak akan pernah dikenal dan dikenang di dunia, dan akhirat. ⚜️
 
 ## Pranala
 
