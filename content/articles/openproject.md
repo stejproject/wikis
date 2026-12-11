@@ -29,3 +29,4 @@ Sesuai dengan lisensi STEJ tentunya.
 12. view-source:https://stejproject.github.io/textedit/ Teks Editor
 13. https://stejproject.github.io/taskbar/solitaire/src/ Solitaire
 14. https://stejproject.github.io/taskbar/STEJSCAN.html STEJSCAN by STEJ Project
+15. https://stejproject.github.io/openproject/colorized.html Editor Restorasi HD
