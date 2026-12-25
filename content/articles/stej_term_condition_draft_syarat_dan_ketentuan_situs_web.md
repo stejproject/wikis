@@ -117,21 +117,17 @@ Data pribadi Anda diproses berdasarkan persetujuan Anda serta kewajiban pelaksan
 3. Mengirimkan invoice, konfirmasi transaksi, pembaruan produk, atau pemberitahuan perubahan ketentuan layanan.
 4. Menangani permintaan bantuan (_customer support_), mediasi _refund_, serta mencegah aktivitas penipuan atau penyalahgunaan hak cipta.
 5. Menganalisis statistik kunjungan pembaca artikel guna meningkatkan kualitas konten dan pengalaman pengguna.
-
-3. Pembagian Data kepada Pihak Ketiga (Status Perantara)
+6. Pembagian Data kepada Pihak Ketiga (Status Perantara)
 
 Sebagai **platform perantara**, kami tidak menjual atau menyewakan data pribadi Anda kepada pihak mana pun. Namun, kami dapat membagikan data Anda secara terbatas kepada pihak berikut:
 
 1. **Pemilik Asli / Pengembang Produk & Solusi:** Nama, kontak, dan detail pesanan Anda akan diteruskan kepada Pemilik Asli sejauh diperlukan untuk penerbitan lisensi resmi, pemberian dukungan teknis, atau negosiasi izin khusus (_reverse engineering_).
 2. **Mitra Penyedia Layanan Infrastruktur:** Penyedia layanan _payment gateway_, layanan _cloud hosting_, dan layanan pengiriman email transaksional yang terikat kewajiban kerahasiaan data.
 3. **Aparat Penegak Hukum / Otoritas Berwenang:** Apabila diwajibkan oleh hukum, perintah pengadilan, atau peraturan perundang-undangan di Republik Indonesia.
-
 4. Penyimpanan, Keamanan, dan Retensi Data
-
-1. Kami menerapkan langkah-langkah keamanan teknis dan organisasional yang wajar (seperti enkripsi SSL/TLS dan pembatasan akses internal) untuk melindungi data pribadi Anda dari akses tidak sah, kebocoran, atau perubahan ilegal.
-2. Data pribadi Anda akan disimpan selama akun Anda aktif atau selama diperlukan untuk memenuhi tujuan transaksi, kewajiban perpajakan/akuntansi, serta penyelesaian sengketa sesuai ketentuan hukum yang berlaku (umumnya hingga **[misal: 5 tahun]** setelah transaksi terakhir).
-
-5. Penggunaan _Cookies_
+5. Kami menerapkan langkah-langkah keamanan teknis dan organisasional yang wajar (seperti enkripsi SSL/TLS dan pembatasan akses internal) untuk melindungi data pribadi Anda dari akses tidak sah, kebocoran, atau perubahan ilegal.
+6. Data pribadi Anda akan disimpan selama akun Anda aktif atau selama diperlukan untuk memenuhi tujuan transaksi, kewajiban perpajakan/akuntansi, serta penyelesaian sengketa sesuai ketentuan hukum yang berlaku (umumnya hingga **[misal: 5 tahun]** setelah transaksi terakhir).
+7. Penggunaan _Cookies_
 
 Situs ini menggunakan _cookies_ untuk mengingat preferensi Anda, menjaga kelancaran proses _checkout_, dan mengukur lalu lintas pengunjung. Anda dapat menonaktifkan _cookies_ melalui pengaturan peramban (_browser_) Anda, namun beberapa fitur transaksi di Situs mungkin tidak berfungsi secara optimal.
 
@@ -189,7 +185,7 @@ Taruh teks ini tepat di atas atau di bawah tombol **"Bayar Sekarang"** / **"Ajuk
 
 Pasang kotak ringkasan ini di paling atas halaman **Syarat & Ketentuan** maupun **Kebijakan Privasi** (di atas teks panjang yang tadi) supaya pengunjung yang malas membaca dokumen panjang tetap menangkap seluruh aturan mainnya dalam 30 detik:
 
-> **Ringkasan Singkat (Yang Wajib Anda Ketahui):****Peran Kami:** **[Nama Situs]** adalah platform perantara resmi yang menghubungkan Anda dengan kreator/pemilik asli produk digital dan solusi.**Artikel Gratis, Aset Lain Terlindungi:** Artikel dan dokumen pendukung di dalamnya bebas dibagikan gratis asal mencantumkan sumber & tautan balik (_CC BY 4.0_). Foto, produk digital, dan solusi berbayar dilindungi hak cipta penuh.**Aturan Kode Program:** Dilarang menyalin atau membongkar kode (_reverse engineer_), kecuali Anda sudah mengantongi **izin tertulis dan membayar biaya lisensi langsung ke Pemilik Asli** melalui perantara kami.**Transaksi & Refund:** Semua produk digital dan solusi bersifat wajib bayar dan **tidak dapat di-refund** setelah akses/file diberikan (kecuali file rusak atau salah deskripsi).**Privasi Data Anda:** Kami tidak menjual data Anda. Nama dan email pembeli hanya diteruskan ke Pemilik Asli sebatas untuk aktivasi lisensi dan dukungan teknis sesuai UU PDP Indonesia.
+> **Ringkasan Singkat (Yang Wajib Anda Ketahui):Peran Kami:** **[Nama Situs]** adalah platform perantara resmi yang menghubungkan Anda dengan kreator/pemilik asli produk digital dan solusi.**Artikel Gratis, Aset Lain Terlindungi:** Artikel dan dokumen pendukung di dalamnya bebas dibagikan gratis asal mencantumkan sumber & tautan balik (_CC BY 4.0_). Foto, produk digital, dan solusi berbayar dilindungi hak cipta penuh.**Aturan Kode Program:** Dilarang menyalin atau membongkar kode (_reverse engineer_), kecuali Anda sudah mengantongi **izin tertulis dan membayar biaya lisensi langsung ke Pemilik Asli** melalui perantara kami.**Transaksi & Refund:** Semua produk digital dan solusi bersifat wajib bayar dan **tidak dapat di-refund** setelah akses/file diberikan (kecuali file rusak atau salah deskripsi).**Privasi Data Anda:** Kami tidak menjual data Anda. Nama dan email pembeli hanya diteruskan ke Pemilik Asli sebatas untuk aktivasi lisensi dan dukungan teknis sesuai UU PDP Indonesia.
 
 Bonus: Teks Singkat untuk _Footer_ Paling Bawah Situs
 
